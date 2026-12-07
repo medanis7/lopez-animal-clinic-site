@@ -1,0 +1,165 @@
+{
+  "language": "en",
+  "site": {
+    "name": "Lopez Animal Clinic",
+    "tagline": "Pawsitively Great Care",
+    "secondaryQuote": "Love is a four-legged Word",
+    "leadVet": "Dr. Lazaro Lopez, DVM",
+    "clientType": "Veterinary Clinic & Pet Hospital",
+    "logo": "/images/client/logo.png",
+    "favicon": "/images/client/logo.png"
+  },
+  "seo": {
+    "title": "Lopez Animal Clinic | Veterinary Clinic & Pet Hospital | Hialeah, FL",
+    "description": "Compassionate veterinary care by Dr. Lazaro Lopez, DVM. Wellness exams, vaccinations, spay & neuter, surgery, laser therapy / IVDD, lab & X-rays. Hialeah, FL 33012. Appointments required.",
+    "url": "https://lopez-animal-clinic.pages.dev",
+    "type": "website"
+  },
+  "contact": {
+    "address": "5374 W 16th Ave, Hialeah, FL 33012",
+    "city": "Hialeah, FL (Miami-Dade County)",
+    "email": "lopvetserv@yahoo.com",
+    "phonePrimary": "(305) 456-0972",
+    "phonePrimaryLink": "13054560972",
+    "phoneSecondary": "(305) 456-0459",
+    "phoneSecondaryLink": "13054560459",
+    "whatsapp": "13054560972",
+    "whatsappLink": "https://wa.me/13054560972",
+    "hours": [
+      { "day": "Monday - Friday", "time": "9:00 AM - 6:00 PM" },
+      { "day": "Saturday", "time": "9:00 AM - 4:00 PM" },
+      { "day": "Sunday", "time": "Closed" }
+    ],
+    "reputation": "4.7 stars across 233 Google reviews",
+    "accessibility": "Wheelchair-accessible entrance and parking lot. On-site restroom."
+  },
+  "emergency": {
+    "title": "After-Hours Emergencies",
+    "message": "For after-hours emergencies, please contact Doral Centre Animal Hospital at (305) 598-1234. Remember to refill medications and prescription diets before holidays.",
+    "referralName": "Doral Centre Animal Hospital",
+    "referralPhone": "(305) 598-1234"
+  },
+  "nav": [
+    { "label": "Home", "href": "#home" },
+    { "label": "About", "href": "#about" },
+    { "label": "Services", "href": "#services" },
+    { "label": "Hours", "href": "#hours" },
+    { "label": "Appointment", "href": "#appointment" },
+    { "label": "Contact", "href": "#contact" }
+  ],
+  "hero": {
+    "headline": "Compassionate Care for Your Furry Family",
+    "subheadline": "Dr. Lazaro Lopez, DVM — Pawsitively Great Care in Hialeah, FL.",
+    "ctaPrimary": "Request an Appointment",
+    "ctaPrimaryHref": "#appointment",
+    "ctaSecondary": "Call Us Now",
+    "ctaSecondaryHref": "tel:13054560972",
+    "image": "https://images.unsplash.com/photo-1583511655457-5949b1f0918f?w=1200&q=80",
+    "imageTag": "[GENERIC_STOCK]"
+  },
+  "about": {
+    "title": "About Lopez Animal Clinic",
+    "intro": "Lopez Animal Clinic is a trusted veterinary clinic and pet hospital serving Hialeah and Miami-Dade County. Led by Dr. Lazaro Lopez, DVM, we provide comfort-first, budget-mindful care for dogs, cats, and other pets.",
+    "highlights": [
+      "4.7 stars across 233 Google reviews",
+      "Compassionate care by Dr. Lazaro Lopez, DVM",
+      "Comfort-first handling and budget-mindful treatment plans",
+      "Wheelchair-accessible entrance and parking",
+      "On-site restroom"
+    ],
+    "image": "https://images.unsplash.com/photo-1575102413127-27929225811f?w=800&q=80",
+    "imageTag": "[GENERIC_STOCK]"
+  },
+  "services": [
+    {
+      "title": "Routine Wellness & Physical Exams",
+      "description": "Regular check-ups to keep your pet healthy and catch issues early.",
+      "image": "https://images.unsplash.com/photo-1575102413127-27929225811f?w=600&q=80",
+      "imageTag": "[GENERIC_STOCK]"
+    },
+    {
+      "title": "Vaccinations & Preventive Care",
+      "description": "Core and lifestyle vaccines plus parasite prevention to protect your pet year-round.",
+      "image": "https://images.unsplash.com/photo-1552023433-d56350f8d982?w=600&q=80",
+      "imageTag": "[GENERIC_STOCK]"
+    },
+    {
+      "title": "Spay & Neuter",
+      "description": "Safe spay and neuter procedures with compassionate, comfort-first handling.",
+      "image": "https://images.unsplash.com/photo-1516767310427-5b9e87506c4b?w=600&q=80",
+      "imageTag": "[GENERIC_STOCK]"
+    },
+    {
+      "title": "General Surgeries",
+      "description": "Skilled general surgical procedures performed with attentive care and monitoring.",
+      "image": "https://images.unsplash.com/photo-1551018747-526c7599bc04?w=600&q=80",
+      "imageTag": "[GENERIC_STOCK]"
+    },
+    {
+      "title": "Laser Therapy (including IVDD)",
+      "description": "Non-invasive laser therapy for pain relief and healing, including IVDD support for dogs.",
+      "image": "https://images.unsplash.com/photo-1551083710-2d78e0232328?w=600&q=80",
+      "imageTag": "[GENERIC_STOCK]"
+    },
+    {
+      "title": "In-House Laboratory & X-Rays",
+      "description": "On-site lab and X-ray diagnostics for fast, accurate results when your pet needs them most.",
+      "image": "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=600&q=80",
+      "imageTag": "[GENERIC_STOCK]"
+    },
+    {
+      "title": "Parasite Prevention & Prescription Diets",
+      "description": "Flea, tick, and heartworm prevention plus prescription diets tailored to your pet's needs.",
+      "image": "https://images.unsplash.com/photo-1519859517377-d3903b18932e?w=600&q=80",
+      "imageTag": "[GENERIC_STOCK]"
+    }
+  ],
+  "testimonials": [
+    {
+      "text": "Dr. Lopez and the team took wonderful care of my dog. Compassionate, honest, and budget-friendly.",
+      "author": "Maria G.",
+      "stars": 5
+    },
+    {
+      "text": "Best vet in Hialeah. The staff truly loves animals and explains everything clearly.",
+      "author": "Carlos M.",
+      "stars": 5
+    },
+    {
+      "text": "Great experience from booking to aftercare. Highly recommend Lopez Animal Clinic.",
+      "author": "Lucia R.",
+      "stars": 5
+    }
+  ],
+  "appointment": {
+    "title": "Request an Appointment",
+    "subtitle": "Appointments are required. Select your pet's needs and preferred time below.",
+    "fields": [
+      { "name": "petType", "label": "Pet Type", "type": "select", "required": true, "options": ["Dog", "Cat", "Other"] },
+      { "name": "petName", "label": "Pet Name", "type": "text", "required": true },
+      { "name": "service", "label": "Service Needed", "type": "select", "required": true, "options": ["Wellness Exam", "Vaccination", "Spay/Neuter", "Surgery Consult", "Laser Therapy / IVDD", "Lab / X-Rays", "Prescription Refill"] },
+      { "name": "preferredDay", "label": "Preferred Day", "type": "text", "required": true, "placeholder": "e.g. Monday" },
+      { "name": "timeWindow", "label": "Time Window", "type": "text", "required": true, "placeholder": "e.g. 9am - 12pm" },
+      { "name": "ownerName", "label": "Owner Name", "type": "text", "required": true },
+      { "name": "phone", "label": "Phone Number", "type": "tel", "required": true }
+    ],
+    "submitLabel": "Send Request via WhatsApp",
+    "whatsappNumber": "13054560972",
+    "whatsappLink": "https://wa.me/13054560972",
+    "callButtons": [
+      { "label": "Call (305) 456-0972", "href": "tel:13054560972" },
+      { "label": "Call (305) 456-0459", "href": "tel:13054560459" }
+    ],
+    "note": "After submitting, you'll be opened to WhatsApp to confirm your booking request. We'll confirm your appointment time by phone."
+  },
+  "map": {
+    "title": "Visit Us",
+    "address": "5374 W 16th Ave, Hialeah, FL 33012",
+    "embedUrl": "https://www.google.com/maps/search/?api=1&query=5374+W+16th+Ave+Hialeah+FL+33012",
+    "mapLink": "https://www.google.com/maps/search/5374+W+16th+Ave+Hialeah+FL+33012"
+  },
+  "footer": {
+    "text": "Lopez Animal Clinic &bull; 5374 W 16th Ave, Hialeah, FL 33012 &bull; (305) 456-0972",
+    "note": "Appointments required. After-hours emergencies: Doral Centre Animal Hospital (305) 598-1234."
+  }
+}
