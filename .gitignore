@@ -1,0 +1,9 @@
+node_modules/
+.wrangler/
+.env
+.env.*
+telegram-bridge.ps1
+clients-outreach.csv
+.DS_Store
+Thumbs.db
+*.log

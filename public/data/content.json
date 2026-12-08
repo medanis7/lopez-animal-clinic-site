@@ -1,0 +1,203 @@
+{
+  "site": {
+    "name": "Lopez Animal Clinic",
+    "tagline": "Pawsitively Great Care",
+    "quote": "Love is a four-legged word.",
+    "logo": "images/client/logo.png",
+    "language": "en"
+  },
+  "contact": {
+    "address": "5374 W 16th Ave, Hialeah, FL 33012",
+    "city": "Hialeah, FL",
+    "phonePrimary": "(305) 456-0972",
+    "phonePrimaryRaw": "13054560972",
+    "phoneSecondary": "(305) 456-0459",
+    "phoneSecondaryRaw": "13054560459",
+    "whatsapp": "13054560972",
+    "email": "lopvetserv@yahoo.com",
+    "emergencyName": "Doral Centre Animal Hospital",
+    "emergencyPhone": "(305) 598-1234",
+    "emergencyPhoneRaw": "13055981234",
+    "mapsQuery": "5374 W 16th Ave, Hialeah, FL 33012"
+  },
+  "hours": [
+    { "day": "Monday – Friday", "time": "9:00 AM – 6:00 PM", "open": true },
+    { "day": "Saturday", "time": "9:00 AM – 4:00 PM", "open": true },
+    { "day": "Sunday", "time": "Closed", "open": false }
+  ],
+  "nav": [
+    { "label": "Home", "href": "#home" },
+    { "label": "Services", "href": "#services" },
+    { "label": "About", "href": "#about" },
+    { "label": "Book", "href": "#appointment" },
+    { "label": "Contact", "href": "#contact" }
+  ],
+  "hero": {
+    "eyebrow": "Veterinary Clinic & Pet Hospital · Hialeah, FL",
+    "title": "Pawsitively Great Care",
+    "subtitle": "Comfort-first veterinary care for the pets you love, led by Dr. Lazaro Lopez, DVM. Appointments are required, so request yours online in under a minute.",
+    "primaryCta": "Request an Appointment",
+    "secondaryCta": "Call (305) 456-0972",
+    "image": "images/stock/hero-vet-dog.jpg",
+    "imageAlt": "A veterinarian gently comforting a tabby cat",
+    "ratingValue": "4.7",
+    "ratingCount": "233"
+  },
+  "highlights": [
+    { "icon": "heart", "title": "Comfort-first handling", "text": "Gentle, low-stress visits for nervous pets." },
+    { "icon": "budget", "title": "Budget-mindful plans", "text": "Clear options that fit your family." },
+    { "icon": "clock", "title": "Easy online requests", "text": "Send your pet's details in under a minute." },
+    { "icon": "shield", "title": "Loved by 233 neighbors", "text": "4.7 stars across Google reviews." }
+  ],
+  "servicesIntro": {
+    "eyebrow": "What we do",
+    "title": "Complete care under one roof",
+    "text": "From routine wellness to advanced laser therapy, our Hialeah clinic handles the everyday and the unexpected for dogs and cats alike."
+  },
+  "services": [
+    {
+      "id": "wellness",
+      "icon": "stethoscope",
+      "title": "Routine Wellness & Physical Exams",
+      "text": "Annual checkups, nose-to-tail physicals, and honest guidance on nutrition, weight, and aging.",
+      "image": "images/stock/happy-dog.jpg"
+    },
+    {
+      "id": "vaccines",
+      "icon": "shield",
+      "title": "Vaccinations & Preventive Care",
+      "text": "Core and lifestyle vaccines kept on schedule, plus flea, tick, and heartworm prevention.",
+      "image": ""
+    },
+    {
+      "id": "spay-neuter",
+      "icon": "scissors",
+      "title": "Spay & Neuter",
+      "text": "Safe, routine sterilization with thoughtful pain management and a calm recovery plan.",
+      "image": ""
+    },
+    {
+      "id": "surgery",
+      "icon": "activity",
+      "title": "General Surgeries",
+      "text": "Soft-tissue procedures performed in-house with careful monitoring before, during, and after.",
+      "image": ""
+    },
+    {
+      "id": "laser",
+      "icon": "zap",
+      "title": "Laser Therapy (including IVDD)",
+      "text": "Drug-free cold laser treatment that eases pain and supports mobility for IVDD and arthritis.",
+      "image": ""
+    },
+    {
+      "id": "lab",
+      "icon": "flask",
+      "title": "In-House Laboratory & X-Rays",
+      "text": "Fast bloodwork and digital imaging on site, so answers and treatment start the same visit.",
+      "image": ""
+    },
+    {
+      "id": "parasite",
+      "icon": "pill",
+      "title": "Parasite Prevention & Prescription Diets",
+      "text": "Targeted parasite control and therapeutic diets, with refills ready before the holidays.",
+      "image": ""
+    }
+  ],
+  "about": {
+    "eyebrow": "Meet your veterinarian",
+    "title": "Dr. Lazaro Lopez, DVM",
+    "paragraphs": [
+      "Dr. Lopez has built his practice around a simple idea: pets heal best when they feel safe. Families across Hialeah know him for a calm hand, a straight answer, and a treatment plan that respects both the pet and the household budget.",
+      "At Lopez Animal Clinic, you see the same trusted doctor visit after visit. That continuity means your pet's history is never lost in a file room, and you always know who is guiding their care."
+    ],
+    "bullets": [
+      "Compassionate, comfort-first exam style",
+      "Clear explanations and transparent options",
+      "In-house lab and imaging for faster answers",
+      "Wheelchair-accessible entrance and parking"
+    ],
+    "image": "images/stock/vet-exam.jpg",
+    "imageAlt": "A young golden retriever puppy walking outdoors"
+  },
+  "laser": {
+    "eyebrow": "Specialized care",
+    "title": "Laser therapy that helps pets move again",
+    "text": "Cold laser therapy is a gentle, non-invasive treatment we use for IVDD, arthritis, post-surgical healing, and chronic pain. Sessions are quick, calming, and free of medication side effects.",
+    "points": [
+      "IVDD and disc-related discomfort",
+      "Arthritis and joint stiffness",
+      "Post-surgical recovery support",
+      "Chronic pain management"
+    ],
+    "cta": "Ask about laser therapy",
+    "image": "images/stock/cat-portrait.jpg",
+    "imageAlt": "A black and white cat resting on a bamboo rail"
+  },
+  "appointment": {
+    "eyebrow": "Book a visit",
+    "title": "Request your appointment",
+    "text": "Tell us a little about your pet and we will confirm your time by phone. Prefer to talk? Call either number below and we will find a slot that works.",
+    "note": "Appointments are required. Requests sent after hours are confirmed the next business morning.",
+    "petTypes": ["Dog", "Cat", "Other"],
+    "services": [
+      "Wellness Exam",
+      "Vaccination",
+      "Spay / Neuter",
+      "Surgery Consult",
+      "Laser Therapy / IVDD",
+      "Lab / X-Rays",
+      "Prescription Refill"
+    ],
+    "timeWindows": [
+      "Mon–Fri · 9:00 AM – 12:00 PM",
+      "Mon–Fri · 12:00 PM – 3:00 PM",
+      "Mon–Fri · 3:00 PM – 6:00 PM",
+      "Sat · 9:00 AM – 12:00 PM",
+      "Sat · 12:00 PM – 4:00 PM"
+    ]
+  },
+  "emergency": {
+    "eyebrow": "After-hours emergencies",
+    "title": "If your pet needs urgent care tonight",
+    "text": "Our clinic is not open overnight. For emergencies outside our hours, please contact our trusted referral partner right away.",
+    "hospital": "Doral Centre Animal Hospital",
+    "phone": "(305) 598-1234",
+    "note": "Reminder: refill medications and prescription diets before holidays and long weekends."
+  },
+  "testimonials": [
+    {
+      "quote": "Owners repeatedly mention how patient and gentle Dr. Lopez is with anxious pets, and how clearly he explains every option.",
+      "name": "Compassionate care",
+      "detail": "Common theme in Google reviews"
+    },
+    {
+      "quote": "Pet parents describe quick help when their animal was hurting, and real improvement in mobility after laser therapy.",
+      "name": "Laser therapy results",
+      "detail": "Common theme in Google reviews"
+    },
+    {
+      "quote": "Honest, kind, and affordable is the pattern: a neighborhood clinic where the team remembers your pet.",
+      "name": "Fair, straightforward pricing",
+      "detail": "Common theme in Google reviews"
+    }
+  ],
+  "gallery": [
+    { "image": "images/stock/hero-vet-dog.jpg", "alt": "A veterinarian comforting a cat during a visit" },
+    { "image": "images/stock/happy-dog.jpg", "alt": "A golden retriever holding a flower" },
+    { "image": "images/stock/vet-exam.jpg", "alt": "A golden retriever puppy walking in the sun" },
+    { "image": "images/stock/cat-portrait.jpg", "alt": "A black and white cat looking at the camera" }
+  ],
+  "contactSection": {
+    "eyebrow": "Visit us",
+    "title": "Right in the heart of Hialeah",
+    "text": "Find us on W 16th Ave with easy parking and a wheelchair-accessible entrance. Walk-ins are welcome for prescription pickups, but please request an appointment for exams and procedures.",
+    "mapEmbed": "https://www.google.com/maps?q=5374%20W%2016th%20Ave%2C%20Hialeah%2C%20FL%2033012&output=embed",
+    "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=5374%20W%2016th%20Ave%2C%20Hialeah%2C%20FL%2033012"
+  },
+  "footer": {
+    "text": "Compassionate veterinary care for Hialeah families and their four-legged members.",
+    "copyright": "Lopez Animal Clinic"
+  }
+}
